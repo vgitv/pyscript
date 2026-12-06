@@ -1,0 +1,5 @@
+#!/bin/bash
+#:pyscript
+set -euo pipefail
+
+PATH="$HOME/Code/vgitv/pyscript/.venv/bin:$PATH" "$@"
